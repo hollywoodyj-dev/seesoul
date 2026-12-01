@@ -335,8 +335,8 @@ def render_index(published: list[dict], preview: bool = False) -> str:
       <section class="page-hero">
         <div class="page-hero__inner">
           <span class="eyebrow">心理智库 · SeeSoul Psychology Insights</span>
-          <h1>把值得关注的心理学知识，写成普通人用得上的说明。</h1>
-          <p>每篇文章都会先从日常经验讲起，再说明研究能支持到哪里、哪里还没有定论。你可以按自己的节奏读，带走一两个对你有用的视角就好。</p>
+          <h1>以心理学研究为基础，理解自我与日常生活</h1>
+          <p>SeeSoul 心理智库聚焦情绪健康、人际关系与心理成长，结合心理学研究与心理咨询视角，提供清晰、严谨、贴近日常的知识解读。我们关注研究发现的实际意义，也如实呈现证据的适用范围与局限，帮助读者增进自我理解，为日常生活中的选择与应对提供参考。</p>
         </div>
       </section>
       <section class="section section--ivory">
@@ -361,7 +361,7 @@ def render_index(published: list[dict], preview: bool = False) -> str:
     """
     return shell(
         "心理智库 · SeeSoul 熙愈心空间",
-        "SeeSoul 心理智库：把心理学写成普通人看得懂、用得上的中文说明。",
+        "SeeSoul 心理智库聚焦情绪健康、人际关系与心理成长，结合心理学研究与心理咨询视角，提供严谨、易懂的知识解读，帮助读者理解自我与日常生活。",
         f"{SITE}/insights/",
         "",
         main,
