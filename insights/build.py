@@ -27,6 +27,7 @@ NAV = """          <a href="{p}index.html">首页</a>
           <a href="{p}compass-start.html">SeeSoul Compass</a>
           <a href="{p}explore.html">自我探索</a>
           <a href="{here}" {cur}>心理智库</a>
+          <a href="{p}daily/">心理日签</a>
           <a href="{p}philosophy.html">Our Philosophy</a>
           <a href="{p}founder.html">认识容熙</a>
           <a class="btn btn--gold" href="{p}booking.html">预约咨询</a>"""
@@ -271,7 +272,7 @@ def shell(title, description, canonical, extra_head, main, current="insights", d
     <footer class="site-footer">
       <div class="site-footer__inner">
         <div><div class="brand" style="color:var(--color-gold-soft)">SEESOUL<small>熙愈心空间</small></div><p class="footer-tagline"><small>Seeing Before Being™</small></p></div>
-        <div style="display:grid;gap:0.5rem"><a href="{p}index.html">首页</a><a href="{p}counselling.html">心理咨询</a><a href="{p}explore.html">自我探索</a><a href="./">心理智库</a></div>
+        <div style="display:grid;gap:0.5rem"><a href="{p}index.html">首页</a><a href="{p}counselling.html">心理咨询</a><a href="{p}explore.html">自我探索</a><a href="./">心理智库</a><a href="{p}daily/">心理日签</a></div>
         <div style="display:grid;gap:0.5rem"><a href="{p}compass-start.html">SeeSoul Compass</a><a href="{p}booking.html">预约咨询</a><a href="{p}index.html#trust">隐私 · 专业边界 · 免责声明</a></div>
       </div>
     </footer>

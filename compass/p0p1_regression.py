@@ -168,7 +168,15 @@ check("insights-draft-not-public", not (root / "insights" / "draft-must-not-publ
 check("insights-no-fake-doi", "doi.org" not in insights_index.lower() and "10.1111" not in insights_index)
 check("insights-nav-on-home", 'href="insights/"' in (root / "index.html").read_text(encoding="utf-8") and "心理智库" in (root / "index.html").read_text(encoding="utf-8"))
 check("insights-explore-urls-unchanged", (root / "article-loneliness.html").exists() and 'href="article-loneliness.html"' in (root / "explore.html").read_text(encoding="utf-8"))
-check("insights-no-daily-nav-until-daily-exists", 'href="../daily/"' not in insights_index and 'href="daily/"' not in insights_index)
+check("insights-has-daily-nav", 'href="../daily/"' in insights_index)
+check("daily-hub-exists", (root / "daily" / "index.html").is_file()
+      and "心理日签" in (root / "daily" / "index.html").read_text(encoding="utf-8")
+      and "psychological-defense" in (root / "daily" / "sitemap.xml").read_text(encoding="utf-8")
+      and "emotional-avoidance" in (root / "daily" / "sitemap.xml").read_text(encoding="utf-8")
+      and "draft-must-not-publish" not in (root / "daily" / "sitemap.xml").read_text(encoding="utf-8")
+      and "future-must-not-publish" not in (root / "daily" / "sitemap.xml").read_text(encoding="utf-8"))
+check("home-has-daily-nav", 'href="daily/"' in (root / "index.html").read_text(encoding="utf-8")
+      and "心理日签" in (root / "index.html").read_text(encoding="utf-8"))
 
 nav_bad = []
 for f in root.glob("*.html"):
