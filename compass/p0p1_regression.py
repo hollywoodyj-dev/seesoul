@@ -99,14 +99,14 @@ pages = {
     "counselling.html": ["查看预约与付款方式", "booking.html", "付款成功不代表预约时间已经确认", "阅读知情同意与保密说明", "cancellation-policy.html", 'data-policy-summary="cancellation-v1.1"'],
     "payment-success.html": ["并不代表 SeeSoul 已经确认收到付款", "根据实际支付记录核对付款状态", "不代表预约时间已经确认", "知情同意书签署", "避免重复付款", "booking.html#booking-email", "前往发送预约邮件", "付款成功，但咨询时间尚未确认", "noindex"],
     "life-theme.html": ["提交预约请求", "这还不是一次已经确认的预约"],
-    "consent.html": ["这一页只是说明，不是已经完成的签署", "CONSENT-DRAFT-2026-10-13", "SSC-CONSENT-2.1-NSW-REVIEW", "INNERPRO", "26 274 066 115", "000", "13 11 14", "consent-counselling.html", "consent-sign.html", 'data-policy-summary="cancellation-v1.1"'],
-    "consent-counselling.html": ["SSC-CONSENT-2.1-NSW-REVIEW", "INNERPRO", "26 274 066 115", "Online Counselling", "Face-to-Face Counselling", "AUD $150", "DRAFT — NOT YET EFFECTIVE", "000", "13 11 14", 'data-policy-summary="cancellation-v1.1"', "迟到不自动构成未出席", "不构成现阶段收取 AUD $75 的依据", "cancellation-policy.html", "1800 043 159", "年满 18"],
+    "consent.html": ["这一页只是说明，不是已经完成的签署", "CONSENT-2026-10-13", "SSC-CONSENT-2.1-NSW-REVIEW", "INNERPRO", "26 274 066 115", "000", "13 11 14", "consent-counselling.html", "consent-sign.html", 'data-policy-summary="cancellation-v1.1"'],
+    "consent-counselling.html": ["SSC-CONSENT-2.1-NSW-REVIEW", "INNERPRO", "26 274 066 115", "Online Counselling", "Face-to-Face Counselling", "AUD $150", "网站目前不提供在线签署", "000", "13 11 14", 'data-policy-summary="cancellation-v1.1"', "迟到不自动构成未出席", "自 2026 年 12 月 1 日起生效", "cancellation-policy.html", "1800 043 159", "contact@seesoul.com.au", "年满 18"],
     "consent-sign.html": ["尚未启用", "consent-counselling.html", "付款状态分开", "cancellation-policy.html", "立即签署", "SSC-CONSENT-2.1-NSW-REVIEW", "booking_reference", "INNERPRO"],
     "nsw-code-of-conduct.html": ["INNERPRO", "26 274 066 115", "1800 043 159", "LEGAL HOLD", "不是", "make-a-complaint-online", "health.nsw.gov.au/phact"],
-    "cancellation-policy.html": ["版本：v1.1｜文案定稿 · 待法律及专业审核", "状态：尚未正式生效", "24 小时前", "AUD $75", "全额退款", "Australian Consumer Law（澳大利亚消费者法）", "生命课题解读服务（AUD $100／50 分钟）不适用本政策", "同一次预约不会同时收取迟取消费用和未出席费用", "Australia/Sydney", "实际经过的 24 小时", "恰好在截止时间收到的通知，仍属于免费取消或改期范围", "不因网站后续更新而自动追溯适用新版本", "尚未作为正式收费条款生效"],
-    "booking.html": ["cancellation-policy.html", 'data-policy-summary="cancellation-v1.1"', "原则上拟收取 AUD $75", "生命课题解读不适用", "迟到不自动构成未出席", "尚未正式生效", "支付咨询费用 AUD $150", "https://buy.stripe.com/cNi7sK59I7VtbKncMo8og00", "发送预约邮件", "booking-email", "付款成功不代表预约时间已经确认", "只有收到 SeeSoul 的正式预约确认回复，预约才算成立", "知情同意书会独立处理", "INNERPRO", "26 274 066 115"],
+    "cancellation-policy.html": ["版本：v1.1", "生效日期：2026 年 12 月 1 日", "24 小时前", "AUD $75", "全额退款", "Australian Consumer Law（澳大利亚消费者法）", "生命课题解读服务（AUD $100／50 分钟）不适用本政策", "同一次预约不会同时收取迟取消费用和未出席费用", "Australia/Sydney", "实际经过的 24 小时", "恰好在截止时间收到的通知，仍属于免费取消或改期范围", "不因网站后续更新而自动追溯适用新版本", "适用于该日及之后由 SeeSoul 确认的预约"],
+    "booking.html": ["cancellation-policy.html", 'data-policy-summary="cancellation-v1.1"', "原则上收取 AUD $75", "生命课题解读不适用", "迟到不自动构成未出席", "自 2026 年 12 月 1 日起生效", "支付咨询费用 AUD $150", "https://buy.stripe.com/cNi7sK59I7VtbKncMo8og00", "发送预约邮件", "booking-email", "付款成功不代表预约时间已经确认", "只有收到 SeeSoul 的正式预约确认回复，预约才算成立", "知情同意书会独立处理", "INNERPRO", "26 274 066 115"],
     "lt-intake.html": ["不是命运预测，也不是心理测评", "LT-12", "lt-safety.html", "life-theme.html#booking", "网站不会替你发送"],
-    "compass-privacy.html": ["不会发送给本网站，也不会发送给 OpenAI", "不会保存在这台浏览器里", "不使用 AI 生成结果", "所填内容不会发送给 OpenAI 用于生成觉察笔记", "本页只说明 Compass", "不能识别所有风险", "compass-safety.html", "旧记录会被清除", "不是心理测试或诊断", "000", "13 11 14", "COMPASS-PRIVACY-2026-10-20-DRAFT"],
+    "compass-privacy.html": ["不会发送给本网站，也不会发送给 OpenAI", "不会保存在这台浏览器里", "不使用 AI 生成结果", "所填内容不会发送给 OpenAI 用于生成觉察笔记", "本页只说明 Compass", "不能识别所有风险", "compass-safety.html", "旧记录会被清除", "不是心理测试或诊断", "000", "13 11 14", "COMPASS-PRIVACY-2026-10-20"],
     "compass-start.html": ["不是心理测试或诊断", "compass-privacy.html", "开始整理自己", "不会发送给本网站或任何 AI", "000", "13 11 14", "compass-v2.js"],
     "lt-safety.html": ["如果你在澳大利亚", "如果你在中国大陆", "如果你在其他地区", "13 11 14", "12356"],
     "lt-draw.html": ["这一版结构对照还不是最终计算规则，不能当作定论。"],
@@ -156,7 +156,7 @@ check("en-booking-same-authorized-live-pay-link",
       and "three separate things" in en_booking
       and "INNERPRO" in en_booking
       and "26 274 066 115" in en_booking
-      and "not yet in force" in en_booking.lower())
+      and "in effect from 1 december 2026" in en_booking.lower())
 check("en-counselling-no-second-payment-flow",
       "buy.stripe.com" not in (root / "en" / "counselling.html").read_text(encoding="utf-8"))
 

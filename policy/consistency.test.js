@@ -25,7 +25,7 @@ function summaryBlocks(html) {
 }
 const canonical = summary.paragraphs.concat([summary.note]);
 const UNQUALIFIED = [
-  [/(?<!拟|现阶段)收取\s*(50%|AUD)/, "unqualified fee"],
+  [/(?<!拟|现阶段|原则上)收取\s*(50%|AUD)/, "unqualified fee"],
   [/必收/, "必收"],
   [/自动扣除/, "自动扣除"],
   [/不予退款|概不退款|不退款/, "no-refund wording"],
@@ -40,9 +40,9 @@ test("canonical strings need no HTML escaping", () => {
 });
 test("canonical summary keeps the key limits", () => {
   const all = canonical.join("");
-  for (const n of ["24 小时", "不收取取消或改期费用", "整个已确认的咨询时段内均未出席且未提前取消", "原则上拟收取 AUD $75（标准咨询费用的 50%）",
-    "有效条款", "适用法律", "迟到不自动构成未出席", "同一次预约不会同时收取迟取消费用和未出席费用", "v1.1 尚待法律及专业审核，尚未正式生效",
-    "不构成现阶段收取 AUD $75 的依据"]) assert.ok(all.includes(n), n);
+  for (const n of ["24 小时", "不收取取消或改期费用", "整个已确认的咨询时段内均未出席且未提前取消", "原则上收取 AUD $75（标准咨询费用的 50%）",
+    "有效条款", "适用法律", "迟到不自动构成未出席", "同一次预约不会同时收取迟取消费用和未出席费用", "v1.1 自 2026 年 12 月 1 日起生效",
+    "适用于该日及之后由 SeeSoul 确认的预约"]) assert.ok(all.includes(n), n);
 });
 
 for (const page of summary.pages) {
